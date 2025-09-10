@@ -1,0 +1,9 @@
+Rincian mater:
+  1. Dasar Dasar Pemrograman Dart
+  2. Github
+  3. Dasar Dasar Flutter
+  4. UI/UX
+  5. Desain Pattern
+  6. Desain Database
+  7. Backend
+  8. Frontend
